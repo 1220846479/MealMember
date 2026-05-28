@@ -1,0 +1,6 @@
+{
+  "name": "admin",
+  "description": "后台管理云函数",
+  "timeout": 3000,
+  "envVariables": {}
+}
